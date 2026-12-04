@@ -1,0 +1,18 @@
+# Build output (Maven)
+target/
+
+# IntelliJ settings
+.idea/
+*.iml
+
+# Node / Playwright (api-tests)
+node_modules/
+playwright-report/
+test-results/
+
+# Local secrets
+.env
+
+# Windows / Mac clutter
+Thumbs.db
+.DS_Store
