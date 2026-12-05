@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: godamsetu
+  datasource:
+    url: jdbc:postgresql://localhost:5432/godamsetu
+    username: godamsetu
+    password: ${DB_PASSWORD:godamsetu}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
